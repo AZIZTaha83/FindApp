@@ -1,0 +1,54 @@
+name: find_app
+description: "Application de découverte de lieux communautaire basée sur Flutter et Firebase"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^4.3.0
+  firebase_auth: ^6.1.3
+  cloud_firestore: ^6.1.1
+  firebase_storage: ^13.0.5
+
+  # State Management
+  riverpod: ^3.2.0
+  flutter_riverpod: ^3.2.0
+  riverpod_annotation: ^4.0.1
+
+  # UI & Navigation
+  go_router: ^17.0.1
+  cached_network_image: ^3.3.0
+  flutter_svg: ^2.0.5
+
+  # Utils
+  geolocator: ^14.0.2
+  geocoding: ^2.1.1
+  google_maps_flutter: ^2.5.0
+  google_places_flutter: ^2.0.7
+  http: ^1.1.0
+  image_picker: ^1.0.0
+  intl: ^0.20.2
+  speech_to_text: ^7.0.0
+  permission_handler: ^11.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/icons/logo.png
+    - assets/fonts/
